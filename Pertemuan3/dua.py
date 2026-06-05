@@ -1,0 +1,2 @@
+Nama = "Budi"
+print(Nama)
